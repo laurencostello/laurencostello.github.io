@@ -15,7 +15,7 @@ For an up-to-date list, visit my [Google Scholar](https://scholar.google.com/cit
 
 
 **Published:**
-- Eveleigh, A., **Costello, L.A.**, Korucu, I., Bailey, C.S. (In Press) Exploring the associations between autistic traits, executive function, emotion recognition, and emotion labeling in preschoolers. Journal of Experimental Child Psychology
+- Eveleigh, A., **Costello, L.A.**, Korucu, I., Bailey, C.S. (2027) Exploring the associations between autistic traits, executive function, emotion recognition, and emotion labeling in preschoolers. Journal of Experimental Child Psychology, doi: 10.1016/j.jecp.2026.106695. [[pdf]](/assets/pdf/eveleigh2026.pdf)
 - **Costello, L.A.**, Garavan, H., Makowski, C., Ahern, J., Potter, A.S., Reid, B.M., Johnson, M.E., Albaugh, M.D.^, Gonçalves, P.D.^ (2026) Cumulative prenatal adversity and fronto-limbic white matter development across adolescence (Preprint). medRxiv, doi: 10.64898/2026.10.22.26366259
 - **Costello, L.A.**, Daugherty, M., Gray, Z.J., Gunnar, M.R., Slavich, G.M., Reid, B.M. (2026) Parental exposure to severe, threatening stressors is associated with elevated inflammation in adolescents independent of genetic relatedness. Brain, Behavior, and Immunity, doi.org/10.1016/j.bbi.2026.107076. [[pdf]](/assets/pdf/costello2026b.pdf)
 - Celestin, G.F., Restrepo, M., Aran, Ö., **Costello, L.A.**, Daugherty, M., Espinola Coombs, P., Reid. B.M. (2026) Salivary cortisol reactivity to stress in pregnancy: A scoping review. Psychoneuroendocrinology, doi:10.1016/j.psyneuen.2026.107895 [[pdf]](/assets/pdf/celestin2026.pdf)
